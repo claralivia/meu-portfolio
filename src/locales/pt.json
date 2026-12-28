@@ -518,6 +518,70 @@
           "Fecha a porta de depuração do projetor para a rede"
         ],
         "tagline": "Tela inicial leve, no estilo Google TV, para o projetor HY320."
+      },
+      {
+        "title": "Painel Automotivo",
+        "slug": "painel-automotivo",
+        "description": "Painel de instrumentos para um tablet no carro, com dados via OBD2, o carro em 3D, navegação offline e alertas de radar e lombada.",
+        "tags": [
+          "Kotlin",
+          "Android",
+          "OpenGL ES",
+          "Bluetooth",
+          "OpenStreetMap",
+          "Python"
+        ],
+        "githubUrl": "https://github.com/claralivia/painel-automotivo",
+        "category": "mobile",
+        "key": "painel-automotivo",
+        "highlights": [
+          "Instrumentos: velocidade, rotação e temperatura do motor por um adaptador ELM327 Bluetooth, com leitura dos códigos de falha e histórico de viagens.",
+          "Carro em 3D: desenhado sobre a rua em que está, com as faixas e o cruzamento à frente.",
+          "Navegação offline: rota calculada no próprio aparelho, com recálculo ao sair do caminho e voz em português.",
+          "Alertas: radares, lombadas e semáforos, além de reportes feitos pelo motorista."
+        ],
+        "tagline": "Painel para tablet no carro, com OBD2, carro em 3D e mapa offline."
+      },
+      {
+        "title": "watch-fe",
+        "slug": "watch-fe",
+        "description": "Adaptação do WatchBridge (MIT, de Raj Tiwari) para levar as notificações do iPhone ao Galaxy Watch FE pelo Bluetooth, sem internet e com ajustes para gastar menos bateria. A base do protocolo e das telas é do projeto original.",
+        "tags": [
+          "Kotlin",
+          "Wear OS",
+          "Jetpack Compose",
+          "Bluetooth LE"
+        ],
+        "githubUrl": "https://github.com/claralivia/watch-fe",
+        "category": "mobile",
+        "key": "watch-fe",
+        "highlights": [
+          "Sem internet: as permissões de rede foram removidas, e a atualização automática também.",
+          "Bateria: saiu o wakelock de 10 minutos, e o anúncio de pareamento passou a durar no máximo 3 minutos.",
+          "Filtro por app: dá para silenciar cada app que já notificou, e as chamadas sempre passam.",
+          "Em português: ícones embutidos, incluindo apps usados no Brasil, e textos de mensagem completos."
+        ],
+        "tagline": "Adaptação do WatchBridge: notificações do iPhone no Galaxy Watch FE."
+      },
+      {
+        "title": "Escritório de Agentes",
+        "slug": "escritorio-agentes",
+        "description": "Página local em pixel art que mostra em tempo real os agentes do Claude Code trabalhando, como um escritório.",
+        "tags": [
+          "Node.js",
+          "JavaScript",
+          "Canvas"
+        ],
+        "githubUrl": "https://github.com/claralivia/escritorio-agentes",
+        "category": "fullstack",
+        "key": "escritorio-agentes",
+        "highlights": [
+          "Cada agente no seu lugar: uma mesa e um boneco que muda conforme o estado, de parado a concluído.",
+          "Ao vivo: um balão mostra o que cada agente está fazendo, e a lateral traz o feed.",
+          "Ordens pela página: agentes liberados recebem tarefas, com aprovação de permissões.",
+          "Local e sem dependências: o servidor só escuta na própria máquina e roda apenas com o Node."
+        ],
+        "tagline": "Os agentes do Claude Code trabalhando em um escritório em pixel art."
       }
     ],
     "caseStudy": "Ver estudo de caso",

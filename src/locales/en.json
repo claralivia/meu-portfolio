@@ -518,6 +518,70 @@
           "Closes the projector's debugging port to the network"
         ],
         "tagline": "A lightweight, Google TV style home screen for the HY320 projector."
+      },
+      {
+        "title": "Painel Automotivo",
+        "slug": "painel-automotivo",
+        "description": "An instrument panel for a tablet in the car, with OBD2 data, the car in 3D, offline navigation and speed camera and speed bump alerts.",
+        "tags": [
+          "Kotlin",
+          "Android",
+          "OpenGL ES",
+          "Bluetooth",
+          "OpenStreetMap",
+          "Python"
+        ],
+        "githubUrl": "https://github.com/claralivia/painel-automotivo",
+        "category": "mobile",
+        "key": "painel-automotivo",
+        "highlights": [
+          "Instruments: speed, revs and engine temperature through a Bluetooth ELM327 adapter, with fault code reading and trip history.",
+          "Car in 3D: drawn on the street it is on, with the lanes and the junction ahead.",
+          "Offline navigation: routes computed on the device, with rerouting and voice guidance in Portuguese.",
+          "Alerts: speed cameras, speed bumps and traffic lights, plus reports made by the driver."
+        ],
+        "tagline": "A car tablet dashboard with OBD2, a 3D car and offline maps."
+      },
+      {
+        "title": "watch-fe",
+        "slug": "watch-fe",
+        "description": "An adaptation of WatchBridge (MIT, by Raj Tiwari) that brings iPhone notifications to the Galaxy Watch FE over Bluetooth, with no internet and changes to use less battery. The protocol and screen foundations come from the original project.",
+        "tags": [
+          "Kotlin",
+          "Wear OS",
+          "Jetpack Compose",
+          "Bluetooth LE"
+        ],
+        "githubUrl": "https://github.com/claralivia/watch-fe",
+        "category": "mobile",
+        "key": "watch-fe",
+        "highlights": [
+          "No internet: network permissions were removed, and so was the automatic update.",
+          "Battery: the 10-minute wakelock is gone, and pairing advertising now lasts 3 minutes at most.",
+          "Per-app filter: any app that has sent a notification can be muted, and calls always come through.",
+          "In Portuguese: built-in icons, including apps used in Brazil, and full message texts."
+        ],
+        "tagline": "A WatchBridge adaptation: iPhone notifications on the Galaxy Watch FE."
+      },
+      {
+        "title": "Escritório de Agentes",
+        "slug": "escritorio-agentes",
+        "description": "A local pixel art page that shows Claude Code agents working in real time, as an office.",
+        "tags": [
+          "Node.js",
+          "JavaScript",
+          "Canvas"
+        ],
+        "githubUrl": "https://github.com/claralivia/escritorio-agentes",
+        "category": "fullstack",
+        "key": "escritorio-agentes",
+        "highlights": [
+          "Every agent in place: a desk and a character that changes with its state, from idle to done.",
+          "Live: a speech bubble shows what each agent is doing, and the sidebar carries the feed.",
+          "Orders from the page: allowed agents take tasks, with permission approvals.",
+          "Local with no dependencies: the server only listens on your own machine and runs on Node alone."
+        ],
+        "tagline": "Claude Code agents at work in a pixel art office."
       }
     ],
     "caseStudy": "Read the case study",
