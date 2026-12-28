@@ -459,6 +459,54 @@
           "A simulator to develop and test without the car"
         ],
         "tagline": "The home screen of my car's head unit, with live data."
+      },
+      {
+        "title": "Música Multimídia",
+        "slug": "musica-multimidia",
+        "description": "A music player for my car's head unit: it reads the USB drive, resumes where it stopped when the car starts and understands voice requests on the device itself, with no internet. It is the companion to my Launcher Multimídia, with the same visual identity.",
+        "tags": [
+          "Kotlin",
+          "Android",
+          "Canvas",
+          "MediaSession",
+          "Service",
+          "Vosk",
+          "JUnit",
+          "Gradle"
+        ],
+        "githubUrl": "https://github.com/claralivia/musica-multimidia",
+        "category": "mobile",
+        "key": "musica-multimidia",
+        "highlights": [
+          "Library by folders, artists, tracks and playlists",
+          "Search by text or voice, matching names by how they sound",
+          "A wake word for commands without touching the screen",
+          "An animated visualizer while the music plays"
+        ],
+        "tagline": "My car's music player, with offline voice search."
+      },
+      {
+        "title": "Launcher Projetor",
+        "slug": "launcher-projetor",
+        "description": "A Google TV style home screen for the HY320 projector. It replaces the factory launcher, which is heavy for a device with 2 GB of RAM: it takes about 200 KB, uses no internet and is fully driven by the remote control.",
+        "tags": [
+          "Kotlin",
+          "Android Views",
+          "RecyclerView",
+          "ADB (dadb)",
+          "JUnit",
+          "Gradle"
+        ],
+        "githubUrl": "https://github.com/claralivia/launcher-projetor",
+        "category": "mobile",
+        "key": "launcher-projetor",
+        "highlights": [
+          "Favorites and apps in rows, organized with the remote",
+          "Three projection light levels, to run cooler",
+          "HDMI input and settings in one place, plus a clock screensaver",
+          "Closes the projector's debugging port to the network"
+        ],
+        "tagline": "A lightweight, Google TV style home screen for the HY320 projector."
       }
     ],
     "caseStudy": "Read the case study",

@@ -459,6 +459,54 @@
           "Simulador para desenvolver e testar sem o carro"
         ],
         "tagline": "A tela inicial da central do meu carro, com dados ao vivo."
+      },
+      {
+        "title": "Música Multimídia",
+        "slug": "musica-multimidia",
+        "description": "Tocador de música para a central multimídia do meu carro: lê o pen-drive, volta de onde parou quando o carro liga e entende pedidos por voz no próprio aparelho, sem internet. Faz par com o meu Launcher Multimídia, com a mesma identidade visual.",
+        "tags": [
+          "Kotlin",
+          "Android",
+          "Canvas",
+          "MediaSession",
+          "Service",
+          "Vosk",
+          "JUnit",
+          "Gradle"
+        ],
+        "githubUrl": "https://github.com/claralivia/musica-multimidia",
+        "category": "mobile",
+        "key": "musica-multimidia",
+        "highlights": [
+          "Biblioteca por pastas, artistas, faixas e playlists",
+          "Busca por texto ou voz, comparando os nomes pelo som",
+          "Palavra de ativação para comandos sem tocar na tela",
+          "Visualizador animado enquanto a música toca"
+        ],
+        "tagline": "Tocador de música do meu carro, com busca por voz sem internet."
+      },
+      {
+        "title": "Launcher Projetor",
+        "slug": "launcher-projetor",
+        "description": "Tela inicial no estilo Google TV para o projetor HY320. Substitui o launcher de fábrica, pesado para um aparelho de 2 GB de RAM: ocupa cerca de 200 KB, não usa internet e é todo navegado pelo controle remoto.",
+        "tags": [
+          "Kotlin",
+          "Android Views",
+          "RecyclerView",
+          "ADB (dadb)",
+          "JUnit",
+          "Gradle"
+        ],
+        "githubUrl": "https://github.com/claralivia/launcher-projetor",
+        "category": "mobile",
+        "key": "launcher-projetor",
+        "highlights": [
+          "Favoritos e aplicativos em fileiras, organizados pelo controle",
+          "Três níveis de luz da projeção, para esquentar menos",
+          "Entrada HDMI e ajustes em um só lugar, além de um relógio como protetor de tela",
+          "Fecha a porta de depuração do projetor para a rede"
+        ],
+        "tagline": "Tela inicial leve, no estilo Google TV, para o projetor HY320."
       }
     ],
     "caseStudy": "Ver estudo de caso",
