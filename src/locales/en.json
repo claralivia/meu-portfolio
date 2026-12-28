@@ -218,7 +218,8 @@
     "filters": {
       "all": "All",
       "frontend": "Front-end",
-      "fullstack": "Full-stack"
+      "fullstack": "Full-stack",
+      "mobile": "Mobile"
     },
     "items": [
       {
@@ -433,6 +434,31 @@
         "category": "fullstack",
         "key": "gerenciador-curriculos",
         "tagline": "Create and manage professional resumes."
+      },
+      {
+        "title": "Launcher Multimídia",
+        "slug": "launcher-multimidia",
+        "description": "A home screen I built for my HB20S head unit, with live car data over OBD2, music controls, weather and a voice assistant. Native Kotlin, drawn on Canvas to run smoothly on modest hardware.",
+        "tags": [
+          "Kotlin",
+          "Android",
+          "Canvas",
+          "Bluetooth",
+          "OBD2 (ELM327)",
+          "Open-Meteo",
+          "JUnit",
+          "Gradle"
+        ],
+        "githubUrl": "https://github.com/claralivia/launcher-multimidia",
+        "category": "mobile",
+        "key": "launcher-multimidia",
+        "highlights": [
+          "Car readings over OBD2 with automatic reconnection",
+          "Fuel consumption estimate even without a MAF sensor",
+          "Lightweight drawing for a head unit with Android 8.1 and 2 GB of RAM",
+          "A simulator to develop and test without the car"
+        ],
+        "tagline": "The home screen of my car's head unit, with live data."
       }
     ],
     "caseStudy": "Read the case study",

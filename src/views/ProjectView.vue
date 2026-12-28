@@ -51,13 +51,13 @@ const highlights = computed(() => (project.value?.highlights ?? []).map(splitLea
 
 // Technologies grouped by role, so the stack reads as an architecture, not a bag.
 const GROUPS: Record<string, string[]> = {
-  front: ['Vue.js 3', 'Vue.js', 'React', 'Next.js', 'Nuxt.js', 'Vite', 'Tailwind CSS', 'Pinia', 'ApexCharts'],
+  front: ['Vue.js 3', 'Vue.js', 'React', 'Next.js', 'Nuxt.js', 'Vite', 'Tailwind CSS', 'Pinia', 'ApexCharts', 'Android', 'Canvas'],
   back: ['Node.js', 'Express', 'NestJS', 'GraphQL', 'FastAPI', 'Python'],
   data: ['MongoDB', 'PostgreSQL', 'MySQL', 'Supabase', 'Firebase'],
   ai: ['Gemini'],
-  infra: ['Vercel', 'Render', 'Cloudflare', 'Monorepo'],
+  infra: ['Vercel', 'Render', 'Cloudflare', 'Monorepo', 'Gradle'],
   design: ['UI/UX', 'Design System', 'Glassmorphism'],
-  lang: ['TypeScript', 'JavaScript', 'PHP'],
+  lang: ['TypeScript', 'JavaScript', 'PHP', 'Kotlin'],
 }
 const ORDER = ['front', 'back', 'data', 'ai', 'infra', 'design', 'lang', 'other']
 const stackGroups = computed(() => {

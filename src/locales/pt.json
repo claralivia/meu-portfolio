@@ -218,7 +218,8 @@
     "filters": {
       "all": "Todos",
       "frontend": "Front-end",
-      "fullstack": "Full-stack"
+      "fullstack": "Full-stack",
+      "mobile": "Mobile"
     },
     "items": [
       {
@@ -433,6 +434,31 @@
         "category": "fullstack",
         "key": "gerenciador-curriculos",
         "tagline": "Criação e gerenciamento de currículos profissionais."
+      },
+      {
+        "title": "Launcher Multimídia",
+        "slug": "launcher-multimidia",
+        "description": "Tela inicial que criei para a central multimídia do meu HB20S, com dados do carro em tempo real via OBD2, controle de música, clima e assistente de voz. Kotlin nativo, desenhado em Canvas para rodar bem em um hardware modesto.",
+        "tags": [
+          "Kotlin",
+          "Android",
+          "Canvas",
+          "Bluetooth",
+          "OBD2 (ELM327)",
+          "Open-Meteo",
+          "JUnit",
+          "Gradle"
+        ],
+        "githubUrl": "https://github.com/claralivia/launcher-multimidia",
+        "category": "mobile",
+        "key": "launcher-multimidia",
+        "highlights": [
+          "Leitura do carro via OBD2 com reconexão automática",
+          "Estimativa de consumo mesmo sem sensor MAF",
+          "Desenho econômico para uma central com Android 8.1 e 2 GB de RAM",
+          "Simulador para desenvolver e testar sem o carro"
+        ],
+        "tagline": "A tela inicial da central do meu carro, com dados ao vivo."
       }
     ],
     "caseStudy": "Ver estudo de caso",
