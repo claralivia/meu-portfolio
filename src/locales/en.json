@@ -582,6 +582,31 @@
           "Local with no dependencies: the server only listens on your own machine and runs on Node alone."
         ],
         "tagline": "Claude Code agents at work in a pixel art office."
+      },
+      {
+        "title": "Guia de Bolso",
+        "slug": "guia-de-bolso",
+        "description": "A platform of quick study guides, designed for phones: step-by-step lessons, copy-ready templates and checklists, all editable on the site itself.",
+        "tags": [
+          "Nuxt 3",
+          "Nuxt UI",
+          "Tailwind CSS",
+          "Pinia",
+          "Supabase",
+          "Vercel"
+        ],
+        "githubUrl": "https://github.com/claralivia/guia-de-bolso",
+        "liveUrl": "https://meu-guia-de-bolso.vercel.app",
+        "category": "fullstack",
+        "key": "guia-de-bolso",
+        "highlights": [
+          "Straight to the point: numbered steps, copy-ready templates and a checklist.",
+          "Customize screen: name, characters, welcome note, modules and lessons, edited on the site.",
+          "Two ways to use it: a demo with no database, or an account with its own content and private media on Supabase.",
+          "Progress on the device: finished lessons and checklists are saved in the browser.",
+          "A pretend checkout: nothing is charged."
+        ],
+        "tagline": "Quick study guides with copy-ready templates and checklists."
       }
     ],
     "caseStudy": "Read the case study",

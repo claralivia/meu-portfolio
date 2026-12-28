@@ -582,6 +582,31 @@
           "Local e sem dependências: o servidor só escuta na própria máquina e roda apenas com o Node."
         ],
         "tagline": "Os agentes do Claude Code trabalhando em um escritório em pixel art."
+      },
+      {
+        "title": "Guia de Bolso",
+        "slug": "guia-de-bolso",
+        "description": "Plataforma de guias rápidos de estudo, pensada para o celular: aulas em passo a passo, modelos para copiar e checklists, tudo editável pelo próprio site.",
+        "tags": [
+          "Nuxt 3",
+          "Nuxt UI",
+          "Tailwind CSS",
+          "Pinia",
+          "Supabase",
+          "Vercel"
+        ],
+        "githubUrl": "https://github.com/claralivia/guia-de-bolso",
+        "liveUrl": "https://meu-guia-de-bolso.vercel.app",
+        "category": "fullstack",
+        "key": "guia-de-bolso",
+        "highlights": [
+          "Aulas diretas ao ponto: passo a passo numerado, modelos prontos para copiar e checklist.",
+          "Tela Personalizar: nome, personagens, recado, módulos e aulas, editados pelo próprio site.",
+          "Duas formas de uso: demonstração sem banco, ou conta com conteúdo próprio e mídias privadas no Supabase.",
+          "Progresso no aparelho: aulas concluídas e checklists ficam salvos no navegador.",
+          "Checkout de brincadeira: nada é cobrado."
+        ],
+        "tagline": "Guias rápidos de estudo, com modelos para copiar e checklists."
       }
     ],
     "caseStudy": "Ver estudo de caso",
