@@ -19,7 +19,6 @@ const techs = computed(() => {
   return [...count.entries()]
     .filter(([, n]) => n > 1)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .slice(0, 7)
     .map(([name]) => name)
 })
 

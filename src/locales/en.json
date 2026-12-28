@@ -491,6 +491,7 @@
         "description": "A Google TV style home screen for the HY320 projector. It replaces the factory launcher, which is heavy for a device with 2 GB of RAM: it takes about 200 KB, uses no internet and is fully driven by the remote control.",
         "tags": [
           "Kotlin",
+          "Android",
           "Android Views",
           "RecyclerView",
           "ADB (dadb)",

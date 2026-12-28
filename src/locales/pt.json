@@ -491,6 +491,7 @@
         "description": "Tela inicial no estilo Google TV para o projetor HY320. Substitui o launcher de fábrica, pesado para um aparelho de 2 GB de RAM: ocupa cerca de 200 KB, não usa internet e é todo navegado pelo controle remoto.",
         "tags": [
           "Kotlin",
+          "Android",
           "Android Views",
           "RecyclerView",
           "ADB (dadb)",
