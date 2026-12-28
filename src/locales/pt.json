@@ -407,18 +407,18 @@
       {
         "title": "CV Studio",
         "slug": "cv-studio",
-        "description": "Aplicação full-stack para gerenciamento e criação de currículos profissionais.",
-        "challenge": "Facilitar a criação, o armazenamento e a formatação de currículos de maneira centralizada.",
-        "solution": "Desenvolvimento de um ecossistema completo, contando com uma API robusta e um front-end interativo para a construção visual dos currículos.",
+        "description": "Editor de currículos para quem precisa de uma versão diferente para cada vaga, com carta de apresentação, PDF com texto selecionável e acompanhamento das candidaturas.",
+        "challenge": "Cada vaga pede um currículo um pouco diferente, e é fácil se perder entre as versões e não lembrar para onde cada uma foi enviada.",
+        "solution": "Um editor com prévia em que cada versão leva o cargo e a empresa, a carta segue o visual do currículo e cada candidatura fica registrada. Interface em Vue 3 e API em Node.js com MongoDB.",
         "tags": [
           "Vue.js 3",
+          "Vite",
+          "Tailwind CSS",
           "Node.js",
-          "TypeScript",
+          "Express",
           "MongoDB",
           "Supabase",
-          "Tailwind CSS",
-          "Vercel",
-          "Render"
+          "Vercel"
         ],
         "githubUrls": [
           {
@@ -433,7 +433,17 @@
         "liveUrl": "https://cv-studio-beta.vercel.app/",
         "category": "fullstack",
         "key": "gerenciador-curriculos",
-        "tagline": "Criação e gerenciamento de currículos profissionais."
+        "tagline": "Um currículo para cada vaga, com carta e candidaturas.",
+        "highlights": [
+          "Uma versão por vaga: identificada por cargo e empresa, e encontrada pela busca.",
+          "Três opções de idioma: currículo em português do Brasil, português de Portugal ou inglês.",
+          "Carta de apresentação: com o mesmo visual do currículo.",
+          "PDF para recrutamento: texto selecionável, que os sistemas de recrutamento conseguem ler.",
+          "Envio pelo celular: compartilhamento do PDF direto do aparelho.",
+          "Candidaturas: acompanhamento do status de cada uma.",
+          "Visual novo: todas as telas redesenhadas, com tema claro e escuro.",
+          "No celular: um editor mais confortável para usar na tela pequena."
+        ]
       },
       {
         "title": "Launcher Multimídia",

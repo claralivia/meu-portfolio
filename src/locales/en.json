@@ -407,18 +407,18 @@
       {
         "title": "CV Studio",
         "slug": "cv-studio",
-        "description": "Full-stack application for managing and creating professional resumes.",
-        "challenge": "Facilitate the creation, storage, and formatting of resumes in a centralized way.",
-        "solution": "Developed a complete ecosystem featuring a robust API and an interactive front-end for visual resume building.",
+        "description": "A resume editor for people who need a different version for each job, with a cover letter, PDFs with selectable text and application tracking.",
+        "challenge": "Each job asks for a slightly different resume, and it is easy to get lost between versions and forget where each one was sent.",
+        "solution": "An editor with live preview where each version carries the role and company, the cover letter matches the resume and every application is recorded. Vue 3 interface and a Node.js API with MongoDB.",
         "tags": [
           "Vue.js 3",
+          "Vite",
+          "Tailwind CSS",
           "Node.js",
-          "TypeScript",
+          "Express",
           "MongoDB",
           "Supabase",
-          "Tailwind CSS",
-          "Vercel",
-          "Render"
+          "Vercel"
         ],
         "githubUrls": [
           {
@@ -433,7 +433,17 @@
         "liveUrl": "https://cv-studio-beta.vercel.app/",
         "category": "fullstack",
         "key": "gerenciador-curriculos",
-        "tagline": "Create and manage professional resumes."
+        "tagline": "A resume for every job, with cover letter and application tracking.",
+        "highlights": [
+          "One version per job: labeled by role and company, and found through search.",
+          "Three language options: resumes in Brazilian Portuguese, European Portuguese or English.",
+          "Cover letter: with the same look as the resume.",
+          "Recruiter-friendly PDF: selectable text that applicant tracking systems can read.",
+          "Sharing from the phone: send the PDF straight from the device.",
+          "Applications: follow the status of each one.",
+          "New look: every screen redesigned, with light and dark themes.",
+          "On phones: a more comfortable editor for the small screen."
+        ]
       },
       {
         "title": "Launcher Multimídia",
