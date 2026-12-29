@@ -1,7 +1,7 @@
 import { onBeforeUnmount, onMounted } from 'vue'
 
 /**
- * Plays with the browser tab. The favicon is the CL mark with a thin bar along
+ * Plays with the browser tab. The favicon is the C. mark with a thin bar along
  * its bottom edge that fills as you scroll the page, and the title calls you
  * back when you switch to another tab. Both are cosmetic: without JavaScript,
  * or with reduced motion, the static favicon from index.html stays as it is.
@@ -18,37 +18,23 @@ const draw = (ctx: CanvasRenderingContext2D, progress: number) => {
   ctx.roundRect(0, 0, s, s, 16)
   ctx.clip()
 
-  const bg = ctx.createLinearGradient(0, 0, 0, s)
-  bg.addColorStop(0, '#17406e')
-  bg.addColorStop(1, '#06111f')
-  ctx.fillStyle = bg
-  ctx.fillRect(0, 0, s, s)
-
-  const sheen = ctx.createLinearGradient(0, 0, 0, s)
-  sheen.addColorStop(0, 'rgba(255,255,255,0.22)')
-  sheen.addColorStop(0.45, 'rgba(255,255,255,0)')
-  ctx.fillStyle = sheen
+  // Same shapes as public/favicon.svg, so the live icon matches the static one.
+  ctx.fillStyle = '#14171c'
   ctx.fillRect(0, 0, s, s)
 
   ctx.lineCap = 'round'
-  ctx.lineJoin = 'round'
-  ctx.lineWidth = 6.5
+  ctx.lineWidth = 7
+  ctx.strokeStyle = '#f7f5f1'
+  ctx.stroke(new Path2D('M40.5 22.2A14 14 0 1 0 40.5 41.8'))
 
-  ctx.strokeStyle = '#fdf3e3'
+  ctx.fillStyle = '#ff8f52'
   ctx.beginPath()
-  ctx.arc(25, 32, 13, (40 * Math.PI) / 180, (-40 * Math.PI) / 180, false)
-  ctx.stroke()
-
-  ctx.strokeStyle = '#ff7a45'
-  ctx.beginPath()
-  ctx.moveTo(43, 21)
-  ctx.lineTo(43, 43)
-  ctx.lineTo(53, 43)
-  ctx.stroke()
+  ctx.arc(47.5, 42.5, 4.6, 0, Math.PI * 2)
+  ctx.fill()
 
   // Scroll progress: a bar along the bottom edge, clipped by the rounded tile.
   if (progress > 0.01) {
-    ctx.fillStyle = '#ff7a45'
+    ctx.fillStyle = '#ff8f52'
     ctx.fillRect(0, s - 7, s * progress, 7)
   }
   ctx.restore()
