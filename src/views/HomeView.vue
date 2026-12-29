@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n'
 import AboutSection from '../components/AboutSection.vue'
 import ProjectsSection from '../components/ProjectsSection.vue'
+import ServicesSection from '../components/ServicesSection.vue'
 import ExperienceSection from '../components/ExperienceSection.vue'
 import ContactSection from '../components/ContactSection.vue'
 import { usePageMeta } from '../composables/usePageMeta'
@@ -17,6 +18,7 @@ usePageMeta(() => ({
 <template>
   <AboutSection />
   <ProjectsSection />
+  <ServicesSection />
   <ExperienceSection />
   <ContactSection />
 </template>

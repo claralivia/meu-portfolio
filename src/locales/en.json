@@ -872,5 +872,28 @@
     "before": "Before",
     "after": "After",
     "hint": "Drag to compare"
+  },
+  "services": {
+    "title": "What I can build for you",
+    "lead": "You have the idea. I build it.",
+    "cta": "Talk about your idea",
+    "items": {
+      "sites": {
+        "title": "Professional websites",
+        "text": "To present your business or your work, on desktop and mobile."
+      },
+      "systems": {
+        "title": "Custom systems",
+        "text": "Built around your daily needs, from records to reports."
+      },
+      "automation": {
+        "title": "Process automation",
+        "text": "What you do by hand today starts happening on its own."
+      },
+      "invites": {
+        "title": "Digital invitations",
+        "text": "Invitations for birthdays, weddings and events, ready to send."
+      }
+    }
   }
 }

@@ -872,5 +872,28 @@
     "before": "Antes",
     "after": "Depois",
     "hint": "Arraste para comparar"
+  },
+  "services": {
+    "title": "O que posso fazer por você",
+    "lead": "Você tem a ideia. Eu construo.",
+    "cta": "Conversar sobre a sua ideia",
+    "items": {
+      "sites": {
+        "title": "Sites profissionais",
+        "text": "Para apresentar o seu negócio ou o seu trabalho, no computador e no celular."
+      },
+      "systems": {
+        "title": "Sistemas sob medida",
+        "text": "Feitos para a necessidade do seu dia a dia, do cadastro aos relatórios."
+      },
+      "automation": {
+        "title": "Automação de processos",
+        "text": "O que hoje você faz à mão passa a acontecer sozinho."
+      },
+      "invites": {
+        "title": "Convites digitais",
+        "text": "Convites para aniversários, casamentos e eventos, prontos para enviar."
+      }
+    }
   }
 }
